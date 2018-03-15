@@ -52,3 +52,8 @@ The LiquidCrystal.h library was also used to print out to LCD for testing.(https
  programmed LCD to print out data clearly.<br>
  Coded four LEDs to light depending on position of the GY-521 for testing.<br>
  Coded L293D to control two motors in a "Car" setting allowing for forwards, backwards and rotational movement.
+
+## Reference:
+https://playground.arduino.cc/Main/MPU-6050
+https://www.arduino.cc/en/Tutorial/LiquidCrystalDisplay
+http://www.ti.com/product/L293D
